@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[4PCS] Multipack Celana Dalam Seamless Tanpa Es Sutra CD Nyaman</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #EE4D2D; --bg: #f5f5f5; --white: #fff; --border: #f2f2f2; --text-muted: #888; }
+        * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: #333; }
+        .container { max-width: 500px; margin: 0 auto; background: var(--white); min-height: 100vh; position: relative; }
+        
+        .product-swiper { width: 100%; aspect-ratio: 1/1; background: #fafafa; margin-top: 0; }
+        
+        /* Flash Sale bar */
+        .flash-sale-bar { color: white; display: flex; align-items: center; justify-content: space-between; padding: 12px 15px; }
+        .fs-left { display: flex; flex-direction: column; }
+        .fs-label { font-size: 16px; font-weight: 900; text-transform: uppercase; font-style: italic; }
+        .fs-subtext { font-size: 9px; font-weight: 700; opacity: 0.9; }
+        .fs-right { display: flex; flex-direction: column; align-items: flex-end; }
+        .fs-timer-label { font-size: 10px; font-weight: 700; margin-bottom: 4px; }
+        .timer-box { background: rgba(0,0,0,0.3); padding: 3px 8px; border-radius: 3px; font-size: 13px; font-weight: 900; font-family: monospace; }
+        
+        .p-info { padding: 15px; border-bottom: 1px solid var(--border); background: #fff; }
+        .p-price-now { font-size: 1.8rem; color: var(--primary); font-weight: 800; }
+        .p-price-was { font-size: 0.85rem; color: #999; text-decoration: line-through; }
+        .p-discount-tag { background: #fee2e2; color: #ef4444; font-size: 11px; font-weight: 800; padding: 2px 6px; border-radius: 4px; }
+        .p-title { font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 10px; }
+        
+        /* Store Section Bar */
+        .shop-section { display: flex; align-items: center; gap: 12px; padding: 15px; border-bottom: 8px solid #f1f1f1; background: #fff; }
+        .shop-logo { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 1px solid #eee; }
+        .shop-info { flex: 1; }
+        .shop-name { font-size: 14px; font-weight: 700; color: #333; }
+        .shop-meta { font-size: 11px; color: #888; margin-top: 2px; }
+
+        .s-section { padding: 15px; border-bottom: 8px solid #f1f1f1; background: #fff; }
+        .s-section-title { font-weight: 800; font-size: 13px; color: #333; text-transform: uppercase; }
+        
+        /* Horizontal Variants Scroll */
+        .variant-scroll-container { display: flex; gap: 10px; overflow-x: auto; padding: 5px 0 15px; scrollbar-width: none; -ms-overflow-style: none; }
+        .variant-scroll-container::-webkit-scrollbar { display: none; }
+        .variant-card { flex: 0 0 100px; border: 1px solid #eee; border-radius: 4px; padding: 4px; position: relative; cursor: pointer; transition: 0.2s; background: #fff; }
+        .v-card-img { width: 100%; aspect-ratio: 1/1; overflow: hidden; border-radius: 2px; margin-bottom: 6px; }
+        .v-card-img img { width: 100%; height: 100%; object-fit: cover; }
+        .v-card-name { font-size: 11px; text-align: center; color: #555; font-weight: 500; height: 32px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .v-check { position: absolute; top: 0; right: 0; background: var(--primary); color: #fff; width: 16px; height: 16px; border-radius: 0 3px 0 8px; font-size: 9px; display: none; align-items: center; justify-content: center; z-index: 2; }
+        .variant-card.active { border-color: var(--primary); }
+        .variant-card.active .v-card-name { color: var(--primary); font-weight: 700; }
+        .variant-card.active .v-check { display: flex; }
+
+        .shipping-box { display: flex !important; align-items: center; gap: 12px; padding: 15px; border-bottom: 8px solid #f1f1f1; background: #fff; cursor: pointer; }
+        .shipping-icon { color: #26aa99; font-size: 18px; }
+        .shipping-text { flex: 1; }
+        .shipping-title { font-size: 12px; font-weight: 600; color: #26aa99; display: flex; align-items: center; gap: 6px; }
+        .shipping-desc { font-size: 11px; color: #888; margin-top: 2px; }
+        
+        /* Features Section */
+        .s-section-features { background: #fff; border-bottom: 8px solid #f1f1f1; }
+        .features-vertical-list { display: flex; flex-direction: column; }
+        .feature-vertical-item { padding: 0 0 30px 0; }
+        .feature-img-large { width: 100%; height: auto; display: block; }
+        .feature-content-large { padding: 15px 20px; }
+        .feature-title-large { font-size: 15px; font-weight: 800; color: #333; margin-bottom: 8px; }
+        .feature-desc-large { font-size: 12px; color: #666; line-height: 1.6; }
+
+        .dropdown-trigger { padding: 15px; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 13px; cursor: pointer; color: #444; border-bottom: 1px solid #f8f8f8;}
+        .dropdown-content { padding: 0 15px 15px; font-size: 13px; color: #666; white-space: pre-wrap; line-height: 1.6; display: none; }
+        .dropdown-content.active { display: block; }
+        
+        .s-testimonial-item { padding: 15px 0; border-bottom: 1px solid #f8f8f8; }
+        .st-header { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+        .st-avatar { width: 32px; height: 32px; border-radius: 50%; border: 1px solid #eee; }
+        .st-name { font-size: 12px; font-weight: 600; color: #333; }
+        .st-stars { color: #f1c40f; font-size: 9px; margin: 2px 0; }
+        .st-meta { font-size: 10px; color: #999; }
+        .st-text { font-size: 12px; color: #444; line-height: 1.6; margin-bottom: 10px; }
+        .st-media img { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; border: 1px solid #eee; }
+        
+        .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 2000; display: none; justify-content: center; align-items: center; padding: 20px; }
+        .lightbox-container { background: transparent; padding: 0; border-radius: 12px; width: 70%; max-width: 350px; position: relative; }
+        .lightbox img { width: 100%; height: auto; border-radius: 12px; display: block; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
+        .lightbox-close { position: absolute; top: -40px; right: 0; color: #fff; font-size: 32px; cursor: pointer; }
+
+        /* Variant Summary styles - FIXED SMALLER SIZING */
+        .summary-card { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid #f0f0f0; border-radius: 8px; margin-bottom: 15px; background: #fafafa; }
+        .summary-img { width: 48px; height: 48px; border-radius: 4px; object-fit: cover; border: 1px solid #eee; flex-shrink: 0; }
+        .summary-info { flex: 1; min-width: 0; }
+        .summary-title { font-size: 12px; font-weight: 700; color: #333; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .summary-variant-name { font-size: 10px; font-weight: 600; color: #888; background: #eee; padding: 2px 8px; border-radius: 3px; display: inline-block; margin-top: 3px; }
+        .summary-check { margin-left: 8px; color: #26aa99; font-size: 16px; }
+
+        /* Related Products Section */
+        .related-swiper { padding: 5px 0 20px; }
+        .related-card { border: 1px solid #eee; border-radius: 12px; overflow: hidden; background: #fff; height: 100%; display: flex; flex-direction: column; transition: transform 0.2s; }
+        .related-card:active { transform: scale(0.98); }
+        .related-img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+        .related-info { padding: 12px; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+        .related-name { font-size: 11px; font-weight: 700; color: #333; height: 32px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.4; }
+        .related-price-row { display: flex; flex-direction: column; }
+        .related-price-now { font-size: 13px; font-weight: 800; color: var(--primary); }
+        .related-price-was { font-size: 9px; color: #999; text-decoration: line-through; }
+        .related-btn { margin-top: 8px; font-size: 10px; font-weight: 800; color: #fff; text-align: center; padding: 8px; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="swiper product-swiper" id="main-slider"><div class="swiper-wrapper"><div class="swiper-slide swiper-slide-video"><video class="slide-video" autoplay muted loop playsinline src="https://down-tx-sg.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vdvm-meppoq726i9s3c.16000081758024293.mp4" style="width:100%; height:100%; object-fit:contain; background:#000;"></video></div><div class="swiper-slide"><img src="https://down-id.img.susercontent.com/file/id-11134207-81ztp-meqzboxi7fgk4b@resize_w450_nl.webp" id="main-product-img" style="width:100%; height:100%; object-fit:contain;"></div><div class="swiper-slide"><img src="https://down-id.img.susercontent.com/file/id-11134207-81zto-meplpd7t1r0k8f@resize_w450_nl.webp"  style="width:100%; height:100%; object-fit:contain;"></div><div class="swiper-slide"><img src="https://down-id.img.susercontent.com/file/id-11134207-81ztn-mepppd3u07ida7@resize_w450_nl.webp"  style="width:100%; height:100%; object-fit:contain;"></div><div class="swiper-slide"><img src="https://down-id.img.susercontent.com/file/id-11134207-81ztm-mepppd3q9czofa@resize_w450_nl.webp"  style="width:100%; height:100%; object-fit:contain;"></div><div class="swiper-slide"><img src="https://down-id.img.susercontent.com/file/id-11134207-81ztk-mepppd42jtvkff@resize_w450_nl.webp"  style="width:100%; height:100%; object-fit:contain;"></div></div><div class="swiper-pagination"></div></div>
+        
+        
+        <div class="flash-sale-bar" style="background: #EE4D2D;">
+            <div class="fs-left">
+                <div class="fs-label">FLASH SALE!!!</div>
+                <div class="fs-subtext">PROMO SPESIAL HARI INI</div>
+            </div>
+            <div class="fs-right">
+                <div class="fs-timer-label"><i class="fas fa-clock"></i> BERAKHIR DALAM</div>
+                <div class="timer-box" id="timer">00 : 00 : 00</div>
+            </div>
+        </div>
+
+        <div class="p-info">
+            <div class="p-price-row" style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+                <span class="p-price-now" id="display-price">Rp 178.000</span>
+                <span class="p-price-was">Rp 245.000</span>
+                <span class="p-discount-tag">-27%</span>
+            </div>
+            <h1 class="p-title">[4PCS] Multipack Celana Dalam Seamless Tanpa Es Sutra CD Nyaman</h1>
+            
+            <div style="font-size: 11px; color: #757575; display:flex; align-items:center; gap:8px;">
+                <span style="color:#f1c40f">★</span> 4.9 
+                <span style="color:#ddd">|</span> 1.3RB Penilaian 
+                <span style="color:#ddd">|</span> 3.6RB+ Terjual
+            </div>
+        </div>
+
+        <!-- Store Info Section -->
+        <div class="shop-section">
+            <img src="https://down-id.img.susercontent.com/file/id-11134216-81ztn-mer0b2kcw0smc0@resize_w80_nl.webp" class="shop-logo">
+            <div class="shop-info">
+                <div class="shop-name">Melaut Bebe Shop</div>
+                <div class="shop-meta">Aktif 1 jam lalu | Kota Jakarta</div>
+            </div>
+        </div>
+
+        
+        <div class="s-section">
+            <div class="s-section-header">
+                <div class="s-section-title">Pilihan: <span id="selected-variant-name" style="color:#EE4D2D; font-weight:500;"></span></div>
+            </div>
+            <div class="variant-scroll-container">
+                
+                    <div class="variant-card active" onclick="selectVariant(this, '178000', '4PCS', 'https://down-id.img.susercontent.com/file/id-11134207-81ztp-meqzboxi7fgk4b@resize_w450_nl.webp')">
+                        <div class="v-card-img">
+                            <img src="https://down-id.img.susercontent.com/file/id-11134207-81ztp-meqzboxi7fgk4b@resize_w450_nl.webp">
+                        </div>
+                        <div class="v-card-name">4PCS</div>
+                        <div class="v-check"><i class="fas fa-check"></i></div>
+                    </div>
+                
+            </div>
+        </div>
+
+        <div class="shipping-box" onclick="scrollToOrder()">
+            <div class="shipping-icon"><i class="fas fa-truck-fast"></i></div>
+            <div class="shipping-text">
+                <div class="shipping-title" id="dynamic-shipping-date">Garansi Tiba: ...</div>
+                <div class="shipping-desc">Dapatkan Jaminan Ongkir s/d 20RB</div>
+            </div>
+            <i class="fas fa-chevron-right" style="color:#ccc; font-size:10px;"></i>
+        </div>
+
+        <div style="background: #fff; border-bottom: 8px solid #f1f1f1;">
+            <div class="dropdown-trigger active" onclick="toggleDropdown(this)">DESKRIPSI PRODUK <i class="fas fa-chevron-down"></i></div>
+            <div class="dropdown-content active">Selamat datang untuk melakukan pemesanan!
+
+Adik cantik, tolong jangan beri kami ulasan buruk, oke?
+Jika Anda tidak puas dengan produk setelah menerimanya, silakan tinggalkan pesan kepada saya terlebih dahulu dan izinkan saya memberikan jawaban yang memuaskan.
+Jika Anda puas dengan produknya, Anda dapat memberi kami ulasan bintang lima. Kami akan mengirimkanmu hadiah kecil~
+
+Bahan utama: sutra es
+Nilai jual utama: penyerapan air dan bernapas, sutra es tanpa jejak, halus seperti sutra dan cepat kering
+Deskripsi Produk
+Jenis: Bawahan
+Bahan: sutra Sutra es sutra
+Warna Putih, kulit, ungu, merah, merah muda, merah muda, hitam, biru, aprikot
+Pola: polos</div>
+            
+            <div class="dropdown-trigger" onclick="toggleDropdown(this)">PANDUAN UKURAN <i class="fas fa-chevron-down"></i></div>
+            <div class="dropdown-content">Ukuran: M: Cocok untuk wanita dengan pinggang 51-60 cm, berat badan 40-50 kg.
+Ukuran Large: Cocok untuk wanita dengan pinggang 60-69 cm dan berat badan 50-60 kg.
+Ukuran XL: Cocok untuk wanita dengan pinggang 69-75 cm dan berat 60-70 kg.
+Ukuran XXL: cocok untuk wanita dengan pinggang 75-84 cm dan berat badan 70-82,50 kg.
+(Produk diukur secara manual, mungkin ada kesalahan 1-2 cm. Sedikit perbedaan antara gambar dan barang asli adalah hal yang wajar. Jika Anda membutuhkan bantuan kami, silakan hubungi saya)<img src="https://down-id.img.susercontent.com/file/id-11134207-81zti-mepppd40ekn85e@resize_w450_nl.webp" style="width:100%; margin-top:10px; border-radius:4px;"></div>
+            <div class="dropdown-trigger" onclick="toggleDropdown(this)">SPESIFIKASI TEKNIS <i class="fas fa-chevron-down"></i></div>
+            <div class="dropdown-content">1. Apakah celana dalam ini akan meluncur ke bawah tanpa strip elastis?
+Produk ini menggunakan bahan sisi pinggang elastis ringan, sesuai dengan lekukan desain yang tidak mudah meluncur, dan tidak akan tercekik, sangat nyaman.
+
+2. Ukuran apa yang harus saya pilih?
+Anda perlu mengukur lingkar pinggang dan pinggul, dikombinasikan dengan berat badan Anda, untuk memilih ukuran yang paling sesuai untuk Anda.
+
+3. Apakah bahannya aman?
+Penggunaan utama bahan sutra es dan katun, selangkangan bahan katun, penyerapan kelembaban dan keringat, bahan sutra es cepat kering, mengurangi perkembangbiakan bau, perlindungan bagian pribadi, penggunaan bahan yang aman.
+
+4. Apakah akan mencubit bokong?
+Tidak, kain ini penuh dengan elastisitas yang dibungkus dengan sangat baik, dan modifikasi lekukan pinggul yang efektif.</div>
+        </div>
+
+        
+        <div class="s-section-features">
+            <div style="padding: 20px 15px 5px; font-weight: 800; font-size: 13px; color: #888; text-transform: uppercase; letter-spacing: 1px;">Fitur Unggulan</div>
+            <div class="features-vertical-list">
+                
+                    <div class="feature-vertical-item">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-81zto-meplpd7t1r0k8f@resize_w450_nl.webp" class="feature-img-large">
+                        <div class="feature-content-large">
+                            <div class="feature-title-large">Siluet Sempurna Tanpa Jahitan</div>
+                            <div class="feature-desc-large">Bebas garis celana mengganggu. Tampil memukau dan selalu percaya diri dengan pakaian ketat favorit Anda sepanjang hari.</div>
+                        </div>
+                    </div>
+                
+                    <div class="feature-vertical-item">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-81ztn-mepppd3u07ida7@resize_w450_nl.webp" class="feature-img-large">
+                        <div class="feature-content-large">
+                            <div class="feature-title-large">Kesejukan Premium Es Sutra</div>
+                            <div class="feature-desc-large">Material inovatif bersirkulasi udara tinggi. Nikmati sensasi sejuk yang senantiasa menjaga area intim tetap segar dan kering.</div>
+                        </div>
+                    </div>
+                
+                    <div class="feature-vertical-item">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-81ztm-mepppd3q9czofa@resize_w450_nl.webp" class="feature-img-large">
+                        <div class="feature-content-large">
+                            <div class="feature-title-large">Kenyamanan Bak Kulit Kedua</div>
+                            <div class="feature-desc-large">Tekstur ultra-lembut yang memeluk lekuk tubuh dengan sempurna. Rasakan kebebasan bergerak tanpa iritasi dalam setiap aktivitas Anda.</div>
+                        </div>
+                    </div>
+                
+                    <div class="feature-vertical-item">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-81ztk-mepppd42jtvkff@resize_w450_nl.webp" class="feature-img-large">
+                        <div class="feature-content-large">
+                            <div class="feature-title-large">Koleksi Premium Empat Potong</div>
+                            <div class="feature-desc-large">Set multipack praktis berbalut warna elegan. Solusi cerdas dan hemat untuk melengkapi koleksi pakaian dalam esensial Anda.</div>
+                        </div>
+                    </div>
+                
+            </div>
+        </div>
+
+        
+        <div class="s-section">
+            <div class="s-section-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px;">
+                <div class="s-section-title">PENILAIAN PRODUK</div>
+                <div style="color:#EE4D2D; font-size:12px; font-weight:600; cursor:pointer;">Lihat Semua ></div>
+            </div>
+            <div class="s-testimonial-list">
+                
+                    <div class="s-testimonial-item">
+                        <div class="st-header">
+                            <img src="data:image/jpeg;base64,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" class="st-avatar">
+                            <div class="st-user-info">
+                                <div class="st-name">Erika Zilfana</div>
+                                <div class="st-stars">★★★★★</div>
+                                <div class="st-meta"><span class="dynamic-date" data-days-ago="3"></span></div>
+                            </div>
+                        </div>
+                        <div class="st-text">Bahan beneran adem pol, teksturnya halus banget kayak sutra. Pas dipake nggak nyeplak sama sekali di celana ketat. Suka banget!</div>
+                        <div class="st-media"><img src="https://down-id.img.susercontent.com/file/id-11134103-8224o-mhbxib0ihjpk62.webp" onclick="openLightbox('https://down-id.img.susercontent.com/file/id-11134103-8224o-mhbxib0ihjpk62.webp')" style="cursor:pointer;"></div>
+                    </div>
+                
+                    <div class="s-testimonial-item">
+                        <div class="st-header">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQaLstZyLef5VvSmMF-orTZ7SWQp_GiAnOSg&s" class="st-avatar">
+                            <div class="st-user-info">
+                                <div class="st-name">ratnaadys</div>
+                                <div class="st-stars">★★★★★</div>
+                                <div class="st-meta"><span class="dynamic-date" data-days-ago="6"></span></div>
+                            </div>
+                        </div>
+                        <div class="st-text">Pengiriman super cepet, packingnya juga rapi banget. Bahannya lentur dan nyaman buat dipake seharian kerja. Worth it banget harganya.</div>
+                        <div class="st-media"><img src="https://down-id.img.susercontent.com/file/id-11134103-8224p-mh01u32ge03x33.webp" onclick="openLightbox('https://down-id.img.susercontent.com/file/id-11134103-8224p-mh01u32ge03x33.webp')" style="cursor:pointer;"></div>
+                    </div>
+                
+                    <div class="s-testimonial-item">
+                        <div class="st-header">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzriQKL5Bzm0cvzndpJ6BfrDGv5YIGVVrQWg&s" class="st-avatar">
+                            <div class="st-user-info">
+                                <div class="st-name"> dewihabibah452</div>
+                                <div class="st-stars">★★★★☆</div>
+                                <div class="st-meta"><span class="dynamic-date" data-days-ago="6"></span></div>
+                            </div>
+                        </div>
+                        <div class="st-text">Awalnya ragu, tapi pas dateng ternyata kualitasnya oke punya. Jahitannya rapi dan beneran seamless. Warnanya juga cantik-cantik.</div>
+                        <div class="st-media"><img src="https://down-id.img.susercontent.com/file/id-11134103-8224s-mhn4j5boi0oz3a.webp" onclick="openLightbox('https://down-id.img.susercontent.com/file/id-11134103-8224s-mhn4j5boi0oz3a.webp')" style="cursor:pointer;"></div>
+                    </div>
+                
+                    <div class="s-testimonial-item">
+                        <div class="st-header">
+                            <img src="https://down-id.img.susercontent.com/file/id-11134233-7rase-m28bliblfz37f9_tn" class="st-avatar">
+                            <div class="st-user-info">
+                                <div class="st-name"> nisahasbyhasibuan</div>
+                                <div class="st-stars">★★★★★</div>
+                                <div class="st-meta"><span class="dynamic-date" data-days-ago="10"></span></div>
+                            </div>
+                        </div>
+                        <div class="st-text">Bahannya dingin banget pas dipake, cocok buat yang gampang keringetan. Ukurannya pas sesuai deskripsi. Next bakal order lagi di sini.</div>
+                        <div class="st-media"><img src="https://down-id.img.susercontent.com/file/id-11134103-82252-mhg01ol0p1j6b2.webp" onclick="openLightbox('https://down-id.img.susercontent.com/file/id-11134103-82252-mhg01ol0p1j6b2.webp')" style="cursor:pointer;"></div>
+                    </div>
+                
+            </div>
+        </div>
+
+        <div id="order-section" style="padding:25px 15px; background:#fff;">
+            <div id="variant-summary"></div>
+            <h3 style="text-align:center; font-weight:900; color:var(--primary); font-size:14px; margin-bottom:15px; text-transform:uppercase;">Formulir Pemesanan</h3>
+            <!-- OrderOnline Embed Code - v8.0.2 --> <div class="ooef"> <form class="orderonline-embed-form" data-username="rara" data-product-slug="seamless-underwear-multipack" data-product-id="69df75716087528b4d09e38a" id="oo-embed-form-seamless-underwear-multipack-4790" data-origin="orderonline"> <div class="ooef-loader"><style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style><div aria-live="polite" role="status"><div>Loading...</div></div></div> </form> </div> <script> if (typeof xLogError != 'function') { var xLogError = function (error) { var req = new XMLHttpRequest(); var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack }); var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error'; req.open('POST', 'https://api.orderonline.id/log', true); req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded'); req.send(params); }; } try { if (typeof xEmbedScript != 'function') { var xEmbedScript = function () { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2', 'oo-embed-js'); }; } if (typeof xEmbedInit != 'function') { var xEmbedInit = function (w, n) { if (w.ooe) return; n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!w._ooe) w._ooe = n; n.push = n;n.loaded = !0;n.version = '8.0.2';n.queue = []; }; } xEmbedInit(window); ooe('setup', 'redirect', 'https://rara.orderonline.id'); ooe('init', '5f12ee789d8e8e5e870172ee', '69df75716087528b4d09e38a', '69df75716087528b4d09e38b', 'oo-embed-form-seamless-underwear-multipack-4790', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":false}); if (!window.jQuery) { !function(w, d, e, v, id, t, s) { if (d.getElementById(id)) return; t = d.createElement(e);t.async = !0;t.src = v;t.id = id; t.addEventListener('load', xEmbedScript); s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery'); } else { xEmbedScript(); } } catch (e) { xLogError(e); throw e; } </script> <!-- End OrderOnline Embed Code -->
+        </div>
+
+        
+    </div>
+    
+    <div id="lightbox" class="lightbox" onclick="this.style.display='none'">
+        <div class="lightbox-container" onclick="event.stopPropagation()">
+            <span class="lightbox-close" onclick="document.getElementById('lightbox').style.display='none'">&times;</span>
+            <img id="lightbox-img">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const mainSwiper = new Swiper('#main-slider', { 
+            pagination: { el: '.swiper-pagination', clickable: true },
+            autoplay: { delay: 5000, disableOnInteraction: false }
+        });
+
+        const videos = document.querySelectorAll('.slide-video');
+        videos.forEach(video => {
+          video.onplay = () => mainSwiper.autoplay.stop();
+          video.onended = () => {
+            mainSwiper.slideNext();
+            mainSwiper.autoplay.start();
+          };
+          video.onpause = () => {
+            if(!video.ended) mainSwiper.autoplay.start();
+          };
+        });
+
+        function selectVariant(el, price, name, image) {
+            document.querySelectorAll('.variant-card').forEach(c => c.classList.remove('active'));
+            el.classList.add('active');
+            document.getElementById('selected-variant-name').innerText = name;
+            
+            if(price) document.getElementById('display-price').innerText = 'Rp ' + Number(price).toLocaleString('id-ID');
+            
+            if (image) {
+                const mainImg = document.getElementById('main-product-img');
+                if (mainImg) {
+                    mainImg.src = image;
+                    const targetIndex = 1;
+                    if (mainSwiper) mainSwiper.slideTo(targetIndex);
+                }
+            }
+
+            const summary = document.getElementById('variant-summary');
+            if (summary) {
+              // Fixed: Escape backticks to prevent premature termination of outer template literal
+              summary.innerHTML = `
+                <div class="summary-card">
+                    <img src="${image}" class="summary-img">
+                    <div class="summary-info">
+                        <div class="summary-title">[4PCS] Multipack Celana Dalam Seamless Tanpa Es Sutra CD Nyaman</div>
+                        <div class="summary-variant-name">${name}</div>
+                    </div>
+                    <i class="fas fa-check-circle summary-check"></i>
+                </div>`;
+            }
+        }
+
+        function toggleDropdown(el) { el.classList.toggle('active'); el.nextElementSibling.classList.toggle('active'); }
+        function scrollToOrder() { 
+          const target = document.getElementById('order-section');
+          if (target) target.scrollIntoView({ behavior: 'smooth' }); 
+        }
+        function openLightbox(src) { 
+          const img = document.getElementById('lightbox-img');
+          if (img) img.src = src; 
+          const lb = document.getElementById('lightbox');
+          if (lb) lb.style.display = 'flex'; 
+        }
+        
+        function updateShippingDate() {
+            const months = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agt", "Sep", "Okt", "Nov", "Des"];
+            const today = new Date();
+            const start = new Date(today);
+            start.setDate(today.getDate() + 3);
+            const end = new Date(today);
+            end.setDate(today.getDate() + 6);
+            
+            let dateStr = "";
+            if (start.getMonth() === end.getMonth()) {
+                dateStr = start.getDate() + " - " + end.getDate() + " " + months[start.getMonth()];
+            } else {
+                dateStr = start.getDate() + " " + months[start.getMonth()] + " - " + end.getDate() + " " + months[end.getMonth()];
+            }
+            
+            const el = document.getElementById('dynamic-shipping-date');
+            if (el) el.innerText = "Garansi Tiba: " + dateStr;
+        }
+
+        function updateReviewDates() {
+            const els = document.querySelectorAll('.dynamic-date');
+            els.forEach(el => {
+                const daysAgo = parseInt(el.getAttribute('data-days-ago')) || 0;
+                const date = new Date();
+                date.setDate(date.getDate() - daysAgo);
+                
+                const day = String(date.getDate()).padStart(2, '0');
+                const month = String(date.getMonth() + 1).padStart(2, '0');
+                const year = date.getFullYear();
+                
+                el.innerText = day + '/' + month + '/' + year;
+            });
+        }
+
+        function startTimer(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = Math.floor(timer / 3600);
+                minutes = Math.floor((timer % 3600) / 60);
+                seconds = Math.floor(timer % 60);
+
+                const hDisplay = hours < 10 ? "0" + hours : hours;
+                const mDisplay = minutes < 10 ? "0" + minutes : minutes;
+                const sDisplay = seconds < 10 ? "0" + seconds : seconds;
+
+                if (display) display.textContent = hDisplay + " : " + mDisplay + " : " + sDisplay;
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            updateShippingDate();
+            updateReviewDates();
+            
+            const firstVariant = document.querySelector('.variant-card');
+            if(firstVariant) (firstVariant).click();
+
+            const timerDisplay = document.querySelector('#timer');
+            if(timerDisplay) {
+                const durationHours = 3;
+                startTimer(3600 * durationHours, timerDisplay);
+            }
+
+            if (document.querySelector('.related-swiper')) {
+                new Swiper('.related-swiper', {
+                    slidesPerView: 'auto',
+                    spaceBetween: 15,
+                    freeMode: true,
+                    autoplay: { delay: 3000, disableOnInteraction: false },
+                });
+            }
+        });
+    </script>
+</body>
+</html>
